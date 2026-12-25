@@ -27,7 +27,7 @@ import {
 ---
 <Layout
   title="VibeControl | Your AI workforce, running your business"
-  description="Hire an AI employee who runs your inbox, follows up with leads, and answers customer questions. One employee, every job. Starts with a $47 AI Workforce Blueprint that maps out the work to hand off."
+  description="Hire an AI employee that knows your business and works with everyone in it. It builds and updates your website, drafts content, and writes your reports. Starts with a $47 working interview."
 >
   <SiteNav />
 
@@ -197,17 +197,17 @@ import {
           <p class="max-w-3xl mx-auto text-lg md:text-xl text-gray-300 leading-relaxed text-pretty">
             You shouldn’t need one AI for sales, another for support, and
             another for reports. VibeControl takes on every one of those jobs
-            as the same AI employee. So the sales follow-up knows what support
-            just promised, and Monday’s report already includes both.
+            as the same AI employee. What it learns about your business in one
+            job, it uses in the next.
           </p>
         </div>
 
         <!-- Jobs -->
         <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-24">
           {[
-            { icon: Inbox, color: 'brand-blue', role: 'Office & operations', desc: 'Keeps inboxes, calendars, and recurring tasks moving for everyone. Flags what needs a person.' },
-            { icon: PhoneCall, color: 'brand-teal', role: 'Sales', desc: 'Follows up with every lead, books calls, and keeps the CRM current. No deal dies because someone forgot the next step.' },
-            { icon: HeartHandshake, color: 'brand-orange', role: 'Customer support', desc: 'Answers routine questions using your policies and each customer’s history. Hands the rest to the right person.' },
+            { icon: Inbox, color: 'brand-blue', role: 'Office & operations', desc: 'Keeps email, contacts, and recurring tasks in one place, and flags what needs a person.' },
+            { icon: PhoneCall, color: 'brand-teal', role: 'Sales', desc: 'Keeps your contacts and deals in one place, and sends the email sequences you set up. Coming soon to the Team plan: it drafts replies to people who contact you and follows up. You approve every message.' },
+            { icon: HeartHandshake, color: 'brand-orange', role: 'Customer support', desc: 'Hand it a customer’s question and it drafts the answer from what it knows about your business. You decide what gets sent.' },
             { icon: PenLine, color: 'brand-coral', role: 'Content', desc: 'Drafts emails, newsletters, and posts in the voice your team already uses.' },
             { icon: BarChart3, color: 'brand-blue', role: 'Reporting', desc: 'Pulls the numbers, summarizes the week, and flags what needs attention before anyone goes looking.' },
           ].map(({ icon: Icon, color, role, desc }) => (
@@ -310,8 +310,8 @@ import {
             <p class="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-3">From $97/month</p>
             <h3 class="text-2xl md:text-3xl font-bold text-white mb-4 leading-tight">Hire it</h3>
             <p class="text-base md:text-lg text-gray-300 leading-relaxed flex-1">
-              Like the work? Give it the rest of your business: sales
-              follow-up, customer support, reporting. It already knows your
+              Like the work? Give it the rest of your website, then more jobs:
+              content, recurring tasks, reporting. It already knows your
               website, and it learns the rest as it goes.
             </p>
             <a href="#pricing" class="mt-8 inline-flex items-center gap-2 text-base font-semibold text-brand-teal hover:text-white transition">
@@ -346,7 +346,7 @@ import {
             </div>
             <p class="text-gray-300 text-base mb-6">One owner. One AI employee that knows your business.</p>
             <ul class="space-y-3 text-base text-gray-300 mb-6 flex-1">
-              <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span><span class="font-semibold text-white">Any job you want to hand off.</span> No per-job fees.</span></li>
+              <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span><span class="font-semibold text-white">Your website and everyday work.</span> No per-job fees.</span></li>
               <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span>Works with your existing AI subscription</span></li>
               <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span>5,000 credits a month for hosted work. You set the cap.</span></li>
               <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span>1 user and 1 website</span></li>
@@ -382,6 +382,7 @@ import {
               <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span>Works with your existing AI subscription</span></li>
               <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span>15,000 credits a month for hosted work. You set the cap.</span></li>
               <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span>2 websites, plus everything in Standard</span></li>
+              <li class="flex items-start gap-2.5"><Check className="w-5 h-5 text-brand-teal shrink-0 mt-0.5" /><span>Coming soon: drafts replies to people who contact you and follows up. You approve every message. Uses credits.</span></li>
             </ul>
             <p class="text-sm text-gray-400 leading-relaxed mb-6">
               Running a second business or location? Add a workspace for
@@ -631,9 +632,8 @@ import {
           <p class="text-base md:text-lg text-gray-300 leading-relaxed">
             It has limits, and we’d rather tell you now. It can’t mow your
             lawn, run your job site, or pack a box. Not yet, anyway. But it can
-            make sure every quote you send gets a yes or a no, every lead gets
-            followed up, and every report gets written, whatever your business
-            does.
+            keep your website current, draft your emails and posts, and get the
+            weekly report written, whatever your business does.
           </p>
         </div>
       </div>
@@ -657,7 +657,7 @@ import {
             { q: 'Who decides what it does?', a: 'You do. You decide what it handles on its own, what waits for your approval, and who on your team can ask it for what. Pricing, strategy, and sensitive conversations stay with your people.' },
             { q: 'Do I have to install anything?', a: 'No. VibeControl runs on our servers, so you can use it from a browser and it keeps working whether your laptop is open or not. If you’d rather have an app, there’s a desktop app for Mac, Windows, and Linux. It can also run everyday work on the AI subscription you already pay for, which is the most economical way to use VibeControl.' },
             { q: 'What AI does it use?', a: 'With credits, we route each job to the right AI for it, so there’s nothing for you to manage. If you connect your own AI subscription, everyday work runs on your plan with no per-task charges from us.' },
-            { q: 'Standard or Team?', a: 'Standard ($97/mo) is one user and one AI employee. Team ($297/mo) puts your people and your AI employee on the same board, and lets you decide who can ask it for what. You can move up to Team anytime.' },
+            { q: 'Standard or Team?', a: 'Standard ($97/mo) is one user and one AI employee. Team ($297/mo) puts your people and your AI employee on the same board, and lets you decide who can ask it for what. Coming soon to Team: it drafts replies to people who contact you and follows up, and you approve every message. You can move up to Team anytime.' },
             { q: 'Can I cancel anytime?', a: 'Yes. Plans are month to month. Cancel from your account settings before your billing date and you won’t be charged again.' },
             { q: 'What if I want help setting it up?', a: 'Most owners don’t need it. If you want to move faster, VibeControl Assist is a monthly program where we work alongside you: monthly sessions to set up the next job, and quarterly reviews of what to hand off next. For the rare business that needs something truly custom, BUILD3R, our software and AI automation company, takes on a few one-off projects.' },
             { q: 'Who’s behind this?', a: 'Dustin Randle. He ran Paragon, a small business IT services company, for 18 years, and now runs BUILD3R, a software and AI automation company. Not a venture-funded startup chasing a valuation. A profitable business with skin in the game.' },
